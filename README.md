@@ -9,7 +9,7 @@
 
 ## Request for Comments (60-Day RFC)
 
-**This is v0.1.2 — an initial public draft released for community review.**
+**This is v0.1.3 — an initial public draft released for community review.**
 
 We are requesting structured feedback from facility operators, critical environment engineers, OT security practitioners, commissioning authorities, and standards-body participants for a period of **60 days** from initial publication.
 
@@ -64,7 +64,7 @@ This framework answers those questions through three lifecycle verification gate
 ```
 bacs-lifecycle-verification-framework/
 ├── README.md              ← You are here
-├── FRAMEWORK.md           ← Full v0.1.2 specification
+├── FRAMEWORK.md           ← Full v0.1.3 specification
 ├── CITATION.cff           ← Citation metadata (GitHub "Cite this repository")
 ├── LICENSE                ← CC BY 4.0 full text
 ├── templates/
@@ -117,7 +117,7 @@ You are free to share and adapt this material for any purpose, including commerc
 
 If you use this framework in research, standards development, or operational practice, please cite:
 
-> Elendu, M. (2026). *BACS Lifecycle Verification Framework* (v0.1.2). Zenodo. https://doi.org/10.5281/zenodo.25614483. Licensed under CC BY 4.0.
+> Elendu, M. (2026). *BACS Lifecycle Verification Framework* (v0.1.3). Zenodo. https://doi.org/10.5281/zenodo.25614483. Licensed under CC BY 4.0.
 
 
 See `CITATION.cff` for machine-readable citation metadata.
