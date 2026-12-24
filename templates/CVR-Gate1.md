@@ -1,7 +1,7 @@
 # Gate 1: Commissioning Verification Record (CVR)
 
 **CVR ID:** `CVR-YYYY-NNN`
-**Framework Version:** BACS Lifecycle Verification Framework v0.1.1
+**Framework Version:** BACS Lifecycle Verification Framework v0.1.3
 **Facility / Site:** [Facility Name / Site ID]
 **Component / Subsystem:** [e.g., Chiller Plant Controller #2 / BMS Supervisory Server / PDU-A EPMS]
 **Asset / CMMS ID:** [Asset Tag / CMMS ID]
@@ -90,4 +90,4 @@
 
 ---
 
-*Template from BACS Lifecycle Verification Framework v0.1.1 · CC BY 4.0*
+*Template from BACS Lifecycle Verification Framework v0.1.3 · CC BY 4.0*
