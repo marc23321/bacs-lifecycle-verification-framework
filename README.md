@@ -3,7 +3,7 @@
 **A vendor-neutral governance framework for the operational security and verification of building automation and control systems (BACS) in data centers and other critical facilities.**
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25614483.svg)](https://doi.org/10.5281/zenodo.25614483)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25614482.svg)](https://doi.org/10.5281/zenodo.25614482)
 
 ---
 
@@ -117,7 +117,7 @@ You are free to share and adapt this material for any purpose, including commerc
 
 If you use this framework in research, standards development, or operational practice, please cite:
 
-> Elendu, M. (2026). *BACS Lifecycle Verification Framework* (v0.1.3). Zenodo. https://doi.org/10.5281/zenodo.25614483. Licensed under CC BY 4.0.
+> Elendu, M. (2026). *BACS Lifecycle Verification Framework* (v0.1.3). Zenodo. https://doi.org/10.5281/zenodo.25614482. Licensed under CC BY 4.0.
 
 
 See `CITATION.cff` for machine-readable citation metadata.

@@ -9,7 +9,7 @@
 
 ## How to cite this document
 
-> Elendu, M. (2026). *BACS Lifecycle Verification Framework* (v0.1.3). Zenodo. https://doi.org/10.5281/zenodo.25614483. Available at https://github.com/marc23321/bacs-lifecycle-verification-framework. Licensed under CC BY 4.0.
+> Elendu, M. (2026). *BACS Lifecycle Verification Framework* (v0.1.3). Zenodo. https://doi.org/10.5281/zenodo.25614482. Available at https://github.com/marc23321/bacs-lifecycle-verification-framework. Licensed under CC BY 4.0.
 
 ---
 
