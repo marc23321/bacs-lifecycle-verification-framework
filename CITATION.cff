@@ -5,7 +5,7 @@ type: dataset
 authors:
   - given-names: "Marcus"
     family-names: "Elendu"
-    orcid: "https://doi.org/10.5281/zenodo.25612814"
+    orcid: "https://orcid.org/0009-0003-5365-3806"
 version: "0.1.2"
 date-released: "2026-12-01"
 license: CC-BY-4.0
