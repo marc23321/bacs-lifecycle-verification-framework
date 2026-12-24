@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+title: "BACS Lifecycle Verification Framework"
+message: "If you use this framework, please cite it using the metadata from this file."
+type: dataset
+authors:
+  - given-names: "Marcus"
+    family-names: "Elendu"
+    orcid: "https://doi.org/10.5281/zenodo.25612814"
+version: "0.1.2"
+date-released: "2026-12-01"
+license: CC-BY-4.0
+url: "https://github.com/marc23321/bacs-lifecycle-verification-framework.git"
+repository-code: "https://github.com/marc23321/bacs-lifecycle-verification-framework.git"
+keywords:
+  - building automation
+  - BACS
+  - operational technology
+  - OT security
+  - data center
+  - critical facilities
+  - verification
+  - governance framework
+  - cybersecurity
+  - NIST SP 800-82
+  - IEC 62443
+abstract: >-
+  A vendor-neutral governance framework for the operational security and
+  verification of building automation and control systems (BACS) in data
+  centers and other critical facilities. Defines three lifecycle verification
+  gates — Commissioning Acceptance, Post-Change Verification, and Scheduled
+  Review — with fillable verification record templates, governance roles,
+  and a RACI decision authority matrix.
